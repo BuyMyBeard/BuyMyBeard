@@ -75,15 +75,15 @@ I’ve taken part in several game jams, including [GMTK](https://gmtk.itch.io/) 
   <!--START_SECTION:waka-->
 
 ```last_7_days
-From: 20 November 2026 - To: 27 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 20 hrs 43 mins
+Total Time: 23 hrs 14 mins
 
-TypeScript   12 hrs 29 mins        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░   60.09 %
-HTML         2 hrs 54 mins         ▓▓▓▒░░░░░░░░░░░░░░░░░░░░░   14.03 %
-Dart         1 hr 13 mins          ▓▒░░░░░░░░░░░░░░░░░░░░░░░   05.86 %
-SCSS         1 hr 6 mins           ▓▒░░░░░░░░░░░░░░░░░░░░░░░   05.31 %
-JSON         59 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   04.80 %
+TypeScript   11 hrs 46 mins        ▓▓▓▓▓▓▓▓▓▓▓▓▒░░░░░░░░░░░░   50.50 %
+HTML         3 hrs 42 mins         ▓▓▓▓░░░░░░░░░░░░░░░░░░░░░   15.88 %
+Dart         2 hrs 57 mins         ▓▓▓░░░░░░░░░░░░░░░░░░░░░░   12.72 %
+SCSS         1 hr 27 mins          ▓▒░░░░░░░░░░░░░░░░░░░░░░░   06.22 %
+JavaScript   55 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.98 %
 ```
 
 <!--END_SECTION:waka-->

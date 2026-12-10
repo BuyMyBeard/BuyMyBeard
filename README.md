@@ -75,11 +75,11 @@ I’ve taken part in several game jams, including [GMTK](https://gmtk.itch.io/) 
   <!--START_SECTION:waka-->
 
 ```last_7_days
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 48 mins
+Total Time: 0 secs
 
-Other        17 mins               ▓▓▓▓▓▓▒░░░░░░░░░░░░░░░░░░   26.48 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
